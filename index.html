@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>兼职英语教练招聘 - 榜眼邦·总部直属交付中心</title>
+  <meta name="description" content="榜眼邦·总部直属交付中心在线一对一英语伴学平台兼职教练招聘官网" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#eff6ff',
+              100: '#dbeafe',
+              200: '#bfdbfe',
+              300: '#93c5fd',
+              400: '#60a5fa',
+              500: '#3b82f6',
+              600: '#2563eb',
+              700: '#1d4ed8',
+              800: '#1e40af',
+              900: '#1e3a8a',
+            }
+          },
+          fontFamily: {
+            sans: ['"PingFang SC"', '"Microsoft YaHei"', '"Hiragino Sans GB"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    :root {
+      --glass-bg: rgba(255, 255, 255, 0.08);
+      --glass-border: rgba(255, 255, 255, 0.12);
+      --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: linear-gradient(180deg, #050c1a 0%, #0a1730 40%, #071124 100%);
+      color: #f8fafc;
+      min-height: 100vh;
+    }
+
+    .glass {
+      background: var(--glass-bg);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--glass-border);
+      box-shadow: var(--glass-shadow);
+    }
+
+    .glass-card {
+      background: rgba(255, 255, 255, 0.06);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+    }
+
+    .glass-card:hover {
+      transform: translateY(-4px);
+      background: rgba(255, 255, 255, 0.1);
+      box-shadow: 0 16px 48px rgba(37, 99, 235, 0.22);
+    }
+
+    .nav-link {
+      position: relative;
+      color: #cbd5e1;
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      color: #ffffff;
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -2px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: linear-gradient(90deg, #60a5fa, #22d3ee);
+      transition: width 0.25s ease;
+    }
+
+    .nav-link:hover::after,
+    .nav-link.active::after {
+      width: 100%;
+    }
+
+    .gradient-text {
+      background: linear-gradient(135deg, #60a5fa 0%, #3b82f6 50%, #22d3ee 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .blob {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(90px);
+      opacity: 0.28;
+      z-index: -1;
+    }
+
+    .video-placeholder {
+      background: rgba(255, 255, 255, 0.05);
+      border: 2px dashed rgba(96, 165, 250, 0.5);
+      border-radius: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 260px;
+      color: #93c5fd;
+      font-weight: 500;
+    }
+
+    .timeline-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #3b82f6;
+      border: 3px solid rgba(59, 130, 246, 0.25);
+      flex-shrink: 0;
+    }
+
+    .section-title {
+      font-size: 1.875rem;
+      font-weight: 700;
+      line-height: 1.25;
+      margin-bottom: 0.75rem;
+    }
+
+    @media (min-width: 768px) {
+      .section-title {
+        font-size: 2.25rem;
+      }
+    }
+
+    .btn-primary {
+      color: white;
+      padding: 0.75rem 1.75rem;
+      border-radius: 9999px;
+      font-weight: 600;
+      background: linear-gradient(135deg, rgba(59, 130, 246, 0.28) 0%, rgba(37, 99, 235, 0.38) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      box-shadow: 0 8px 24px rgba(37, 99, 235, 0.2);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      background: linear-gradient(135deg, rgba(59, 130, 246, 0.4) 0%, rgba(37, 99, 235, 0.5) 100%);
+      box-shadow: 0 12px 32px rgba(37, 99, 235, 0.32);
+    }
+
+    .btn-outline {
+      color: #bfdbfe;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      padding: 0.75rem 1.75rem;
+      border-radius: 9999px;
+      font-weight: 600;
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      transition: all 0.2s ease;
+    }
+
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.12);
+      border-color: rgba(255, 255, 255, 0.28);
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body class="antialiased">
+  <!-- 顶部固定导航 -->
+  <header class="fixed top-0 left-0 right-0 z-50">
+    <nav class="glass mx-3 mt-3 rounded-2xl px-5 py-3 md:mx-6 md:mt-4 md:px-8">
+      <div class="flex items-center justify-between">
+        <a href="#home" class="flex items-center gap-2 text-lg font-bold text-white md:text-xl">
+          <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-brand-600 text-white">
+            <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+          </span>
+          <span>榜眼邦·总部直属交付中心</span>
+        </a>
+
+        <ul class="hidden items-center gap-6 text-sm font-medium lg:flex">
+          <li><a href="#intro" class="nav-link">平台简介</a></li>
+          <li><a href="#courses" class="nav-link">课程体系</a></li>
+          <li><a href="#delivery" class="nav-link">交付中心</a></li>
+          <li><a href="#requirements" class="nav-link">任职要求</a></li>
+          <li><a href="#process" class="nav-link">上课流程</a></li>
+          <li><a href="#training" class="nav-link">培训考核</a></li>
+          <li><a href="#orders" class="nav-link">接课流程</a></li>
+        </ul>
+
+        <div class="hidden md:block">
+          <a href="#apply" class="btn-primary text-sm">申请成为教练</a>
+        </div>
+
+        <button id="mobileMenuBtn" class="rounded-lg p-2 text-slate-300 hover:bg-white/10 md:hidden" aria-label="打开菜单">
+          <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </button>
+      </div>
+
+      <!-- 移动端菜单 -->
+      <div id="mobileMenu" class="hidden mt-4 border-t border-white/10 pt-4 md:hidden">
+        <ul class="flex flex-col gap-3 text-sm font-medium text-slate-300">
+          <li><a href="#intro" class="block rounded-lg px-3 py-2 hover:bg-white/10 hover:text-white">平台简介</a></li>
+          <li><a href="#courses" class="block rounded-lg px-3 py-2 hover:bg-white/10 hover:text-white">课程体系</a></li>
+          <li><a href="#delivery" class="block rounded-lg px-3 py-2 hover:bg-white/10 hover:text-white">交付中心</a></li>
+          <li><a href="#requirements" class="block rounded-lg px-3 py-2 hover:bg-white/10 hover:text-white">任职要求</a></li>
+          <li><a href="#process" class="block rounded-lg px-3 py-2 hover:bg-white/10 hover:text-white">上课流程</a></li>
+          <li><a href="#training" class="block rounded-lg px-3 py-2 hover:bg-white/10 hover:text-white">培训考核</a></li>
+          <li><a href="#orders" class="block rounded-lg px-3 py-2 hover:bg-white/10 hover:text-white">接课流程</a></li>
+          <li><a href="#apply" class="block rounded-lg bg-brand-600 px-3 py-2 text-center text-white">申请成为教练</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="relative flex min-h-[92vh] items-center justify-center overflow-hidden pt-28 pb-16 md:pt-32">
+      <div class="blob bg-blue-700 w-80 h-80 top-16 -left-24"></div>
+      <div class="blob bg-cyan-700 w-96 h-96 bottom-0 -right-20"></div>
+      <div class="container mx-auto px-5 md:px-8">
+        <div class="mx-auto max-w-4xl text-center">
+          <div class="mb-6 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-sm font-medium text-blue-200 backdrop-blur-sm">
+            <span class="h-2 w-2 rounded-full bg-cyan-400"></span>
+            总部直属交付中心直招
+          </div>
+          <h1 class="mb-6 text-4xl font-extrabold leading-tight tracking-tight md:text-6xl">
+            <span class="gradient-text">在线 1 对 1 英语伴学平台</span><br />
+            <span class="text-white">兼职英语教练招聘</span>
+          </h1>
+          <p class="mb-10 text-lg leading-relaxed text-slate-300 md:text-xl">
+            在这里，用碎片化时间实现专业价值。总部直属交付中心全程赋能，让教练专注于教学本身。
+          </p>
+          <div class="flex flex-col items-center justify-center gap-4 sm:flex-row">
+            <a href="https://ocna5j8pf10h.feishu.cn/share/base/form/shrcnT8RXA1OUUwUREtiJAQOp1c" class="btn-primary w-full sm:w-auto" target="_blank" rel="noopener noreferrer">立即申请</a>
+            <a href="#intro" class="btn-outline w-full sm:w-auto">了解岗位</a>
+          </div>
+
+          <div class="mt-16 grid gap-4 sm:grid-cols-3">
+            <div class="glass-card rounded-2xl p-5 text-center">
+              <div class="mb-2 text-3xl font-bold text-blue-300">10000+</div>
+              <div class="text-sm text-slate-400">累计学员数</div>
+            </div>
+            <div class="glass-card rounded-2xl p-5 text-center">
+              <div class="mb-2 text-3xl font-bold text-blue-300">26 个</div>
+              <div class="text-sm text-slate-400">覆盖全国省市</div>
+            </div>
+            <div class="glass-card rounded-2xl p-5 text-center">
+              <div class="mb-2 text-3xl font-bold text-blue-300">300+</div>
+              <div class="text-sm text-slate-400">累计教练数</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 平台简介 -->
+    <section id="intro" class="py-20">
+      <div class="container mx-auto px-5 md:px-8">
+        <div class="mx-auto max-w-3xl text-center">
+          <h2 class="section-title text-white">平台简短介绍</h2>
+          <p class="mb-10 text-slate-400">AI伴学，智教一对一</p>
+        </div>
+        <div class="grid gap-6 md:grid-cols-3">
+          <div class="glass-card rounded-2xl p-7">
+            <div class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-white/10 text-blue-300">
+              <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+            </div>
+            <h3 class="mb-2 text-lg font-semibold text-white">在线 1 对 1 教学</h3>
+            <p class="text-sm leading-relaxed text-slate-400">腾讯会议面对面开摄像头实时互动，因材施教。</p>
+          </div>
+          <div class="glass-card rounded-2xl p-7">
+            <div class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-white/10 text-blue-300">
+              <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path></svg>
+            </div>
+            <h3 class="mb-2 text-lg font-semibold text-white">体系化课程内容</h3>
+            <p class="text-sm leading-relaxed text-slate-400">学生覆盖三到高三，教练自主选择。</p>
+          </div>
+          <div class="glass-card rounded-2xl p-7">
+            <div class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-white/10 text-blue-300">
+              <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+            </div>
+            <h3 class="mb-2 text-lg font-semibold text-white">总部交付中心赋能</h3>
+            <p class="text-sm leading-relaxed text-slate-400">教研、培训、运营、排课全流程支持。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 课程体系 -->
+    <section id="courses" class="py-20">
+      <div class="container mx-auto px-5 md:px-8">
+        <div class="mb-12 text-center">
+          <h2 class="section-title text-white">课程体系介绍</h2>
+          <p class="text-slate-400">单词阅读语法三位一体精准帮助学生</p>
+        </div>
+        <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <div class="glass-card rounded-2xl p-6">
+            <h3 class="mb-2 text-xl font-bold text-white">单词课</h3>
+            <p class="text-sm text-slate-400">一节正课➕十节抗遗忘复习课</p>
+          </div>
+          <div class="glass-card rounded-2xl p-6">
+            <h3 class="mb-2 text-xl font-bold text-white">阅读课</h3>
+            <p class="text-sm text-slate-400">一节正课➕三节抗遗忘复习课</p>
+          </div>
+          <div class="glass-card rounded-2xl p-6">
+            <h3 class="mb-2 text-xl font-bold text-white">语法课</h3>
+            <p class="text-sm text-slate-400">一节正课➕三节抗遗忘复习课</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 产品模式 -->
+    <section class="py-20">
+      <div class="container mx-auto px-5 md:px-8">
+        <div class="mb-12 text-center">
+          <h2 class="section-title text-white">产品模式</h2>
+          <p class="text-slate-400">通过艾宾浩斯遗忘曲线抵抗抗遗忘</p>
+        </div>
+        <div class="mx-auto max-w-5xl">
+          <div class="glass rounded-3xl p-8 md:p-12">
+            <div class="flex flex-col items-center justify-center gap-8 md:flex-row">
+              <div class="flex-1 rounded-2xl bg-white/5 p-6 text-center">
+                <div class="mb-3 inline-flex h-14 w-14 items-center justify-center rounded-full bg-white/10 text-blue-300">
+                  <svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"></path><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                </div>
+                <h3 class="mb-2 text-xl font-bold text-white">1 节正课</h3>
+                <p class="text-sm text-slate-400">一小时单词带背<br>聚焦单词识记</p>
+              </div>
+              <div class="text-2xl font-bold text-blue-400">+</div>
+              <div class="flex-1 rounded-2xl bg-white/5 p-6 text-center">
+                <div class="mb-3 inline-flex h-14 w-14 items-center justify-center rounded-full bg-white/10 text-blue-300">
+                  <svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+                </div>
+                <h3 class="mb-2 text-xl font-bold text-white">10 次抗遗忘复习课</h3>
+                <p class="text-sm text-slate-400">复习课是根据艾宾浩斯遗忘曲线设置 21 天一共 10 次抗遗忘复习课，带学生回顾复习正课所学单词。</p>
+              </div>
+            </div>
+            <div class="mt-8 rounded-2xl bg-white/5 p-6 text-left">
+              <p class="whitespace-pre-line text-sm leading-relaxed text-slate-300">
+每 1 节正课完成后，依据艾宾浩斯遗忘曲线，在 21 天内安排 10 次抗遗忘复习。
+复习节点：课后第 1、2、3、5、7、9、12、14、17、21 天，带领学生巩固本节课单词，强化记忆。
+👉 举例：张教练的小明 8 点、小红 10 点上完正课，之后就要按上面的时间点，依次完成 10 次单词复习课。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 总部交付中心 -->
+    <section id="delivery" class="py-20">
+      <div class="container mx-auto px-5 md:px-8">
+        <div class="mb-12 text-center">
+          <h2 class="section-title text-white">总部交付中心</h2>
+          <p class="text-slate-400">最大的教练团队，最成体系的教学支持</p>
+        </div>
+        <div class="grid gap-6 md:grid-cols-2">
+          <div class="glass-card rounded-2xl p-7">
+            <h3 class="mb-4 text-lg font-semibold text-white">对兼职教练的支持</h3>
+            <ul class="space-y-3 text-sm text-slate-400">
+              <li class="flex items-start gap-3"><span class="mt-1.5 h-2 w-2 rounded-full bg-blue-400"></span>课前课后完整通知反馈模板</li>
+              <li class="flex items-start gap-3"><span class="mt-1.5 h-2 w-2 rounded-full bg-blue-400"></span>人性化最具温度的管理环境</li>
+              <li class="flex items-start gap-3"><span class="mt-1.5 h-2 w-2 rounded-full bg-blue-400"></span>各种突发情况最专业的支持</li>
+            </ul>
+          </div>
+          <div class="glass-card rounded-2xl p-7">
+            <h3 class="mb-4 text-lg font-semibold text-white">平台优势展示</h3>
+            <ul class="space-y-3 text-sm text-slate-400">
+              <li class="flex items-start gap-3"><span class="mt-1.5 h-2 w-2 rounded-full bg-cyan-400"></span>标准化上课 SOP</li>
+              <li class="flex items-start gap-3"><span class="mt-1.5 h-2 w-2 rounded-full bg-cyan-400"></span>教练自由根据自己时间接课</li>
+              <li class="flex items-start gap-3"><span class="mt-1.5 h-2 w-2 rounded-full bg-cyan-400"></span>全国各地服务中心招生渠道</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 任职要求 -->
+    <section id="requirements" class="py-20">
+      <div class="container mx-auto px-5 md:px-8">
+        <div class="mb-12 text-center">
+          <h2 class="section-title text-white">兼职教练 · 基本任职要求</h2>
+        </div>
+        <div class="mx-auto max-w-4xl">
+          <div class="glass rounded-3xl p-8 md:p-10">
+            <div class="grid gap-4 sm:grid-cols-2">
+              <div class="flex items-start gap-4 rounded-xl bg-white/5 p-4">
+                <span class="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full bg-white/10 text-blue-300 font-bold text-sm">1</span>
+                <div>
+                  <h4 class="font-semibold text-white">英语水平</h4>
+                  <p class="text-sm text-slate-400">四级及以上英语水平</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4 rounded-xl bg-white/5 p-4">
+                <span class="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full bg-white/10 text-blue-300 font-bold text-sm">2</span>
+                <div>
+                  <h4 class="font-semibold text-white">稳定带课</h4>
+                  <p class="text-sm text-slate-400">接到学生后连续稳定带课至少三个月</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4 rounded-xl bg-white/5 p-4">
+                <span class="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full bg-white/10 text-blue-300 font-bold text-sm">3</span>
+                <div>
+                  <h4 class="font-semibold text-white">薪资结算</h4>
+                  <p class="text-sm text-slate-400">每月 15 号结算上月薪资</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4 rounded-xl bg-white/5 p-4">
+                <span class="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full bg-white/10 text-blue-300 font-bold text-sm">4</span>
+                <div>
+                  <h4 class="font-semibold text-white">上课时间</h4>
+                  <p class="text-sm text-slate-400">上课时间一般在周内晚上和周末白天</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 上课流程 -->
+    <section id="process" class="py-20">
+      <div class="container mx-auto px-5 md:px-8">
+        <div class="mb-12 text-center">
+          <h2 class="section-title text-white">上课流程及形式示范</h2>
+        </div>
+        <div class="mx-auto max-w-4xl">
+          <a href="https://meeting.tencent.com/crm/KEBZm0JGfc" target="_blank" rel="noopener noreferrer"
+             class="glass-card flex flex-col items-center justify-center rounded-2xl p-10 text-center hover:bg-white/10">
+            <div class="mb-4 inline-flex h-16 w-16 items-center justify-center rounded-full bg-blue-600/30 text-blue-300">
+              <svg class="h-8 w-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <h3 class="mb-2 text-xl font-semibold text-white">点击观看上课流程示范</h3>
+            <p class="text-sm text-slate-400">将跳转至腾讯会议录制页面观看</p>
+          </a>
+          <p class="mt-4 text-center text-xs text-slate-500">视频托管在腾讯会议，点击卡片即可在新标签页播放。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 培训考核 -->
+    <section id="training" class="py-20">
+      <div class="container mx-auto px-5 md:px-8">
+        <div class="mb-12 text-center">
+          <h2 class="section-title text-white">新人培训 & 考核机制</h2>
+        </div>
+        <div class="mx-auto max-w-5xl">
+          <div class="grid gap-8 lg:grid-cols-3">
+            <div class="glass-card rounded-2xl p-6">
+              <div class="mb-3 text-sm font-semibold text-blue-300">阶段一</div>
+              <h3 class="mb-2 text-lg font-bold text-white">教练培训营直播宣讲培训</h3>
+              <p class="text-sm text-slate-400">系统讲解平台规则、教学理念与产品模式，帮助新教练快速上手。</p>
+            </div>
+            <div class="glass-card rounded-2xl p-6">
+              <div class="mb-3 text-sm font-semibold text-blue-300">阶段二</div>
+              <h3 class="mb-2 text-lg font-bold text-white">模拟课堂演练</h3>
+              <p class="mb-4 text-sm text-slate-400">培训营内两两老师组队进行磨课，互相打磨授课节奏与互动技巧。</p>
+            </div>
+            <div class="glass-card rounded-2xl p-6">
+              <div class="mb-3 text-sm font-semibold text-blue-300">阶段三</div>
+              <h3 class="mb-2 text-lg font-bold text-white">正式考核</h3>
+              <p class="mb-4 text-sm text-slate-400">两两组队磨课完成后互相扮演学生，录制考核要求视频并填写考核表格。</p>
+            </div>
+          </div>
+          <div class="mt-8 rounded-2xl bg-white/5 p-6 text-center">
+            <h4 class="mb-2 font-semibold text-white">通过标准</h4>
+            <p class="text-sm text-slate-400">考核点评超过 90 分即可通过</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 接课流程 -->
+    <section id="orders" class="py-20">
+      <div class="container mx-auto px-5 md:px-8">
+        <div class="mb-12 text-center">
+          <h2 class="section-title text-white">接课流程说明</h2>
+          <p class="text-slate-400">考核通过后，如何接单</p>
+        </div>
+        <div class="mx-auto max-w-5xl">
+          <div class="glass rounded-3xl p-8 md:p-12">
+            <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+              <div class="relative rounded-2xl bg-white/5 p-5 text-center">
+                <div class="absolute -top-3 -right-3 flex h-8 w-8 items-center justify-center rounded-full bg-blue-600 text-xs font-bold text-white">1</div>
+                <h4 class="mb-2 font-semibold text-white">完善资料</h4>
+                <p class="text-xs text-slate-400">制作名片，头像</p>
+              </div>
+              <div class="relative rounded-2xl bg-white/5 p-5 text-center">
+                <div class="absolute -top-3 -right-3 flex h-8 w-8 items-center justify-center rounded-full bg-blue-600 text-xs font-bold text-white">2</div>
+                <h4 class="mb-2 font-semibold text-white">进入接课群</h4>
+                <p class="text-xs text-slate-400">接课群内根据教练自己时间选择接课单</p>
+              </div>
+              <div class="relative rounded-2xl bg-white/5 p-5 text-center">
+                <div class="absolute -top-3 -right-3 flex h-8 w-8 items-center justify-center rounded-full bg-blue-600 text-xs font-bold text-white">3</div>
+                <h4 class="mb-2 font-semibold text-white">学管团队派单</h4>
+                <p class="text-xs text-slate-400">学管团队发送教练名片和视频给顾问团队，根据教练接课速度和考核视频优秀程度派单</p>
+              </div>
+              <div class="relative rounded-2xl bg-white/5 p-5 text-center">
+                <div class="absolute -top-3 -right-3 flex h-8 w-8 items-center justify-center rounded-full bg-blue-600 text-xs font-bold text-white">4</div>
+                <h4 class="mb-2 font-semibold text-white">按约授课</h4>
+                <p class="text-xs text-slate-400">准时上课并完成课后反馈</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA / 申请 -->
+    <section id="apply" class="py-20">
+      <div class="container mx-auto px-5 md:px-8">
+        <div class="glass rounded-3xl p-10 text-center md:p-16">
+          <h2 class="mb-6 text-3xl font-bold text-white md:text-4xl">成为兼职英语教练</h2>
+          <div class="flex flex-col items-center justify-center gap-4 sm:flex-row">
+            <a href="https://ocna5j8pf10h.feishu.cn/share/base/form/shrcnT8RXA1OUUwUREtiJAQOp1c" class="btn-primary w-full sm:w-auto" target="_blank" rel="noopener noreferrer">立即申请</a>
+            <a href="#" class="btn-outline w-full sm:w-auto">咨询入口</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 底部 -->
+  <footer class="border-t border-white/10 bg-white/5 py-10 backdrop-blur-sm">
+    <div class="container mx-auto px-5 md:px-8">
+      <div class="flex flex-col items-center justify-between gap-4 md:flex-row">
+        <div class="text-sm text-slate-400">
+          © 2026 榜眼邦·总部直属交付中心. All rights reserved.
+        </div>
+        <div class="flex gap-6 text-sm text-slate-400">
+          <a href="#" class="hover:text-white">【底部链接占位】</a>
+          <a href="#" class="hover:text-white">【底部链接占位】</a>
+          <a href="#" class="hover:text-white">【底部链接占位】</a>
+        </div>
+      </div>
+      <div class="mt-6 text-center text-xs text-slate-500">
+        【平台备注信息占位：如公司名称、备案号、联系方式等】
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // 移动端菜单切换
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // 点击移动端菜单链接后收起菜单
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // 导航栏当前章节高亮
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    function onScroll() {
+      const scrollPos = window.scrollY + 120;
+      sections.forEach(section => {
+        const top = section.offsetTop;
+        const height = section.offsetHeight;
+        const id = section.getAttribute('id');
+        if (scrollPos >= top && scrollPos < top + height) {
+          navLinks.forEach(link => {
+            link.classList.remove('active');
+            if (link.getAttribute('href') === '#' + id) {
+              link.classList.add('active');
+            }
+          });
+        }
+      });
+    }
+
+    window.addEventListener('scroll', onScroll);
+    onScroll();
+  </script>
+</body>
+</html>
